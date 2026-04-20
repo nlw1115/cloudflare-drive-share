@@ -1,0 +1,13 @@
+DRIVE_ROOT_FOLDER_ID=your-google-drive-folder-id
+SITE_TITLE=My Drive Share
+
+# Pick one auth mode.
+# 1) Public Google Drive folder + API key
+GOOGLE_API_KEY=your-google-drive-api-key
+
+# 2) Private folder shared to a service account
+# GOOGLE_SERVICE_ACCOUNT_EMAIL=worker-drive@your-project.iam.gserviceaccount.com
+# GOOGLE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\nYOUR_PRIVATE_KEY\n-----END PRIVATE KEY-----\n"
+
+# Optional: Google Workspace domain-wide delegation
+# GOOGLE_IMPERSONATE_USER=someone@your-domain.com
